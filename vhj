@@ -1,0 +1,167 @@
+---
+name: Qatar Landscaping Excellence
+colors:
+  surface: '#fbf9f8'
+  surface-dim: '#dcd9d9'
+  surface-bright: '#fbf9f8'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f6f3f2'
+  surface-container: '#f0eded'
+  surface-container-high: '#eae8e7'
+  surface-container-highest: '#e4e2e1'
+  on-surface: '#1b1c1c'
+  on-surface-variant: '#42493e'
+  inverse-surface: '#303030'
+  inverse-on-surface: '#f3f0f0'
+  outline: '#72796e'
+  outline-variant: '#c2c9bb'
+  surface-tint: '#3b6934'
+  primary: '#154212'
+  on-primary: '#ffffff'
+  primary-container: '#2d5a27'
+  on-primary-container: '#9dd090'
+  inverse-primary: '#a1d494'
+  secondary: '#705b3e'
+  on-secondary: '#ffffff'
+  secondary-container: '#fbdeb9'
+  on-secondary-container: '#766143'
+  tertiary: '#3a3935'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#51504b'
+  on-tertiary-container: '#c5c2bc'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#bcf0ae'
+  primary-fixed-dim: '#a1d494'
+  on-primary-fixed: '#002201'
+  on-primary-fixed-variant: '#23501e'
+  secondary-fixed: '#fbdeb9'
+  secondary-fixed-dim: '#dec29f'
+  on-secondary-fixed: '#271903'
+  on-secondary-fixed-variant: '#564428'
+  tertiary-fixed: '#e5e2db'
+  tertiary-fixed-dim: '#c9c6c0'
+  on-tertiary-fixed: '#1c1c18'
+  on-tertiary-fixed-variant: '#474742'
+  background: '#fbf9f8'
+  on-background: '#1b1c1c'
+  surface-variant: '#e4e2e1'
+typography:
+  headline-xl:
+    fontFamily: Newsreader
+    fontSize: 48px
+    fontWeight: '600'
+    lineHeight: '1.2'
+  headline-lg:
+    fontFamily: Newsreader
+    fontSize: 36px
+    fontWeight: '600'
+    lineHeight: '1.3'
+  headline-md:
+    fontFamily: Newsreader
+    fontSize: 28px
+    fontWeight: '500'
+    lineHeight: '1.4'
+  body-lg:
+    fontFamily: Manrope
+    fontSize: 18px
+    fontWeight: '400'
+    lineHeight: '1.6'
+  body-md:
+    fontFamily: Manrope
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: '1.6'
+  label-sm:
+    fontFamily: Manrope
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: '1.2'
+    letterSpacing: 0.05em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  base: 8px
+  xs: 4px
+  sm: 12px
+  md: 24px
+  lg: 48px
+  xl: 80px
+  grid-columns: '12'
+  grid-gutter: 24px
+  grid-margin: auto
+---
+
+## Brand & Style
+
+The design system is built on a foundation of "Refined Arid Luxury." It balances the raw, organic beauty of desert landscapes with the precision of high-end architectural landscaping. The goal is to evoke a sense of tranquility, growth, and unwavering professionalism.
+
+The visual style follows a **Corporate/Modern** aesthetic with a **Tactile** edge. It utilizes generous whitespace to mimic the openness of a garden, while grounding elements with earthy tones and soft elevations. This approach ensures the brand feels approachable to residential clients while maintaining the authority required for large-scale commercial contracts in Qatar’s competitive market.
+
+## Colors
+
+The palette is derived directly from the Qatari landscape—merging the lush vibrancy of managed flora with the natural warmth of the desert.
+
+- **Primary (Lush Green):** A deep, forest-toned green used for brand identity, primary actions, and success states. It represents life, health, and environmental stewardship.
+- **Secondary (Sandy Beige):** A warm, sophisticated neutral used for accents, secondary buttons, and decorative backgrounds. It provides a soft contrast to the green.
+- **Tertiary (Desert Bone):** A very light, warm off-white used for section backgrounds to avoid the sterile feel of pure white.
+- **Neutral (Deep Charcoal):** A high-contrast dark gray used exclusively for typography and iconography to ensure maximum readability and a premium, grounded feel.
+
+## Typography
+
+This design system employs a serif-sans pairing to reflect the intersection of traditional horticultural wisdom and modern engineering.
+
+- **Headlines:** Uses **Newsreader**. This serif typeface provides a literary, authoritative, and premium feel. It should be used for all major section headings and hero statements.
+- **Body & Labels:** Uses **Manrope**. This sans-serif is highly legible and modern. Its geometric yet slightly softened curves complement the "friendly yet professional" requirement. 
+- **Scale:** Maintain generous line heights (1.6 for body) to ensure the text feels breathable and easy to digest, mirroring the "open space" philosophy of the brand.
+
+## Layout & Spacing
+
+The layout utilizes a **Fixed Grid** model for desktop to maintain a controlled, editorial feel, transitioning to a fluid model for mobile devices. 
+
+- **The Rhythm:** Spacing is based on an 8px baseline grid. Large-scale sections should use 'xl' spacing (80px) to allow the imagery of greenery and landscapes to breathe.
+- **The Grid:** A 12-column structure is used for the desktop experience. Content containers should be centered with a maximum width of 1280px to prevent excessive line lengths in the typography.
+- **Negative Space:** Do not fear empty space. In this design system, white space (or rather, "Bone" space) is a design element that signifies luxury and order.
+
+## Elevation & Depth
+
+To create a professional and trustworthy feel, the design system avoids aggressive shadows in favor of **Ambient Shadows**.
+
+- **Shadow Character:** Use low-opacity (10-15%) shadows with a large blur radius and a slight vertical offset. Shadows should be slightly tinted with the Primary Green or Secondary Beige colors (e.g., `#2D5A27` at 5% opacity) to make them feel integrated into the environment rather than "floating" on top.
+- **Surface Tiers:**
+    - **Level 0:** Main background (Desert Bone).
+    - **Level 1:** Cards and interactive elements. These use a subtle 1px border in a slightly darker beige plus the ambient shadow.
+    - **Level 2:** Navigation bars and modals, using a more pronounced blur to indicate priority.
+
+## Shapes
+
+The shape language is defined by **Rounded** corners, specifically avoiding sharp industrial edges to reflect the organic nature of landscaping.
+
+- **Standard Elements:** Buttons, input fields, and small chips use a 0.5rem (8px) radius.
+- **Containers:** Large cards and image frames use a 1rem (16px) radius to create a softer, more inviting visual frame for project photography.
+- **Iconography:** Icons should feature rounded caps and corners to match the UI elements, maintaining a unified visual language.
+
+## Components
+
+### Buttons
+Primary buttons use the Lush Green background with Bone text. Secondary buttons use a Beige outline or solid Beige background with Charcoal text. All buttons feature a 0.5rem corner radius and a subtle lift effect on hover.
+
+### Cards
+Cards are the primary vehicle for showcasing portfolio projects. They feature a 1rem corner radius, a soft ambient shadow, and a 1px border (`#D4B996` at 30% opacity). Images within cards should always be top-aligned and bleed to the edges of the top and sides.
+
+### Input Fields
+Inputs should have a solid Bone background with a 1px Sandy Beige border. On focus, the border transitions to Lush Green with a subtle outer glow to guide the user.
+
+### Chips & Tags
+Used for identifying plant types or service categories (e.g., "Irrigation," "Hardscape"). These are small, pill-shaped elements with a light tint of the primary green and dark green text.
+
+### Additional Suggested Components
+- **Before/After Slider:** A custom component to showcase landscape transformations, utilizing a center-handle for user interaction.
+- **Service Icons:** A custom set of line-art icons representing Qatari-specific services like "Majlis Gardens" or "Palm Care."
